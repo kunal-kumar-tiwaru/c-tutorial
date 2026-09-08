@@ -1,4 +1,5 @@
-#include<math.h>
+#include <stdio.h>
+#include <math.h>
 
 int main(){
 
@@ -11,7 +12,7 @@ int main(){
     float num2;
     scanf("%f", &num2);
 
-    switch (sym) {
+    switch (sym){
         case '+':printf("%f", num1 + num2);
             break;
         case '-':printf("%f", num1 - num2);
