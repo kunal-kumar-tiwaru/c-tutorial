@@ -30,16 +30,20 @@ void bubblesort(int arr[],int size){
 }
 
 int main(){
-    int arr[10]={1,3,6,21,25,36,256,369,2001,8555};
+    int arr[10]={1,88,66,545,55,215,2,5,5,25};
     int size=10;
     int key=25;
+    bubblesort(arr,size);
     int result=binarysearch(arr,size,key);
     if(result != -1){
-        printf("element found at %d",result);
+        printf("element found at %d\n",result);
     }
     else{
-        printf("result not found");
+        printf("result not found\n");
 
+    }
+    for(int i=0;i<size;i++){
+        printf("%d  ",arr[i]);
     }
     return 0;
 
