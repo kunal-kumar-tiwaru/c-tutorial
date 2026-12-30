@@ -30,8 +30,8 @@ void bubblesort(int arr[],int size){
 }
 
 int main(){
-    int arr[10]={1,88,66,545,55,215,2,5,5,25};
-    int size=10;
+    int arr[10]={1,88,66,545,55,215,2,5,5,25,26};//work on shorted array only 
+    int size=11;
     int key=25;
     bubblesort(arr,size);
     int result=binarysearch(arr,size,key);
