@@ -3,7 +3,7 @@
 
 int main(){
     //file open 
-    FILE *file=fopen("file.txt","a+");
+    FILE *file=fopen("file.txt","w");
 
     if(file==NULL){
         printf("file open Error");
